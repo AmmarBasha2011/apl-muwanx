@@ -1,20 +1,20 @@
 {
-  "name": "muwanx",
-  "package": "muwanx",
-  "version": "1.0.0",
-  "title": "مكتبة muwanx — مكتبة muwanx للغة APL للغة APL",
-  "description": "مكتبة muwanx للغة APL. كلمات عربية للغة APL تلف حزمة muwanx.",
-  "entry": "muwanx_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "muwanx"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "muwanx"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-muwanx"
+ "name": "muwanx",
+ "package": "muwanx",
+ "version": "1.0.0",
+ "title": "مكتبة muwanx للغة APL",
+ "description": "مكتبة muwanx للغة APL. كلمات عربية للغة APL تلف حزمة muwanx.",
+ "entry": "muwanx_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "muwanx"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "muwanx"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-muwanx"
 }
